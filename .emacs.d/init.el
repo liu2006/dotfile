@@ -16,7 +16,7 @@
 (setopt	show-paren-delay 0)
 (setopt	electric-indent-mode nil)
 
-(add-to-list 'default-frame-alist '(font . "Iosevka Light-18"))
+(add-to-list 'default-frame-alist '(font . "Iosevka Light-19"))
 
 (setopt c-ts-indent-offset 4)
 
@@ -111,3 +111,4 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  )
+(put 'set-goal-column 'disabled nil)
